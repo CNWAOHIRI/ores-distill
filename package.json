@@ -1,0 +1,13 @@
+{
+  "name": "ores-distill",
+  "author": "Ores Tech",
+  "description": "Rank and deduplicate text lines while retaining original line numbers.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./distill/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
